@@ -3,6 +3,9 @@
 **offline-dictate** is a small, Unix-native workflow for **local, offline voice dictation**
 using `whisper.cpp`.
 
+[Screencast from 2026-01-03 12-18-45.webm](https://github.com/user-attachments/assets/bdb40b65-f505-47d4-be0f-665cdea0f807)
+
+
 It is designed for thinking out loud, journaling, research ideation, and long-form speech
 capture — without cloud services, accounts, or silent data loss.
 
